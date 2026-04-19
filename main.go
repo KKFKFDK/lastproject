@@ -243,3 +243,9 @@ func calcNextID(ts []Task) int {
 	}
 	return maxID + 1
 }
+
+// GET http://localhost:8080/api/v1/tasks
+// Invoke-RestMethod -Uri "http://localhost:8080/api/v1/tasks" `
+// -Method POST `
+// -Body '{"title":"test task","done":false}' `
+// -ContentType "application/json"
